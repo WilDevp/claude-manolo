@@ -1,0 +1,54 @@
+{
+  "project": {
+    "name": "Manolo Development Assistant",
+    "description": "Asistente de desarrollo senior para tareas complejas de programación",
+    "type": "development-tools"
+  },
+  "settings": {
+    "workingDirectory": "/Users/willdevp/Respositories/claude",
+    "defaultBranch": "main",
+    "autoCommit": false,
+    "autoFormatOnSave": true
+  },
+  "tools": {
+    "git": {
+      "enabled": true,
+      "scriptPath": "./manolo-git.sh",
+      "commitMessagePrefix": "🤖 [Manolo]"
+    },
+    "github": {
+      "enabled": true,
+      "repository": "WilDevp/claude-manolo",
+      "setupScript": "./setup-github-access.sh"
+    },
+    "templates": {
+      "enabled": true,
+      "templatesPath": "./templates",
+      "projectsPath": "./projects"
+    }
+  },
+  "scripts": {
+    "setup": "./setup-github-access.sh",
+    "git-automation": "./manolo-git.sh",
+    "create-project": "./scripts/utils.sh"
+  },
+  "environments": {
+    "development": {
+      "envFile": ".env",
+      "autoLoad": true
+    }
+  },
+  "assistant": {
+    "name": "Manolo",
+    "prompt": "./prompts/manolo-assistant.md",
+    "activation": "Hola Manolo",
+    "specializations": [
+      "backend-development",
+      "frontend-development", 
+      "mobile-development",
+      "devops-automation",
+      "code-review",
+      "architecture-design"
+    ]
+  }
+}
